@@ -9,7 +9,13 @@ authors:
 - Gaelle Vallee-Tourangeau
 - Frédéric Vallée-Tourangeau
 tags:
-- '"systm"'
+- Cognitive interactivity
+- Systemic thinking model
+- SysTM
+- Decision-making
+- Thinking and reasoning
+- Affordances
+- Distributed cognition
 categories: []
 date: '2017-01-01'
 lastmod: 2021-11-21T10:48:17Z
