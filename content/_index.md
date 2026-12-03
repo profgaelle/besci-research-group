@@ -41,8 +41,9 @@ sections:
 
         ### Current projects
           - GRACE: Gauging Resilience in the face of uncertAinty through Creative Engagement
-          - Embodied and distributed cognition in art-making and creative problem solving
-          - Arts-based approaches to wellbeing at work
+          - Creative empowerment: what helps people start and sustain creative practice
+          - The role of film in prosocial behaviour
+          - Design, behaviour change and sustainable consumption (PhD, co-supervised with Design at Kingston School of Art)
           - Community-centred nature-based solutions for climate adaptation
           - The psychology of environmental choices
           - Decision-making in academic peer review
