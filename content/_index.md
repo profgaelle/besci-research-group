@@ -1,7 +1,7 @@
 ---
 # Leave the homepage title empty to use the site title
 title:
-date: 2022-10-24
+date: 2026-12-03
 type: landing
 
 sections:
@@ -12,34 +12,40 @@ sections:
       image:
         filename: welcome.jpg
       text: |
-        We study the psychology of behaviour change and creative action.
+        We study creative practice as a way of thinking and acting in the world.
 
-        We're interested in the barriers and drivers of behaviour across contexts, whether that's pursuing creative practice, making sustainability-led decisions, making professional judgements, or getting vaccinated.
-        
-        Building on our work in health decisions and vaccine hesitancy, our current main focus is the study of creative cognition and practice: understanding creativity not just as a cognitive process, but as behaviour that people must initiate, sustain, and navigate obstacles to maintain.
-        
-        We use experimental psychology alongside practice-based methods—including lived experience.
+        We ask how people begin and sustain creative practice, and what it gives them, especially when the future is uncertain. Our work draws on embodied and distributed (4E) cognition: thinking happens through the body, through materials and with other people, as well as in the head.
+
+        We combine experimental psychology with practice-based methods, including lived experience and the knowledge of artists and makers.
   - block: markdown
     content:
       title: |
         Our Research
       subtitle: ''
       text: |
-        **Creative Cognition**
-        Understanding how people generate ideas, solve problems, and collaborate with AI systems to create. We study creativity as a distributed process involving both mental operations and physical actions within one's immediate environment.
+        **Creative practice and resilience**
 
-        **Decision-Making & Uncertainty**  
-        Investigating how people make judgments under uncertainty, from peer review evaluations to vaccine decisions. We examine the role of information design, autonomy, and cognitive biases.
+        Whether creative practice helps people become more resilient in the face of uncertainty, and how that change can be seen in what they do. This is the focus of our [GRACE](project/grace/) project.
 
-        **Behavioural Change**
-        Exploring what motivates behaviour change in sustainability, healthcare and organizational contexts. Our work informs policy and practice across sectors.
+        **Thinking through making**
 
-        ### Current Projects
-          - Arts-based interventions for workplace wellbeing and organisational performance
-          - Embodied and distributed cognition in art-making and creative problem-solving
-          - Community-centered nature-based solutions for climate adaptation
-          - The psychology of environmental choices and pro-environmental behaviour
-          - The psychology of academic peer-review decision-making
+        How ideas form through hands, materials and surroundings in art-making and creative problem solving.
+
+        **Creative empowerment**
+
+        What helps people start creative practice and keep it going, and how to recognise that capacity.
+
+        **Decisions under uncertainty**
+
+        How people judge and decide when outcomes are unclear, from peer review to vaccination. This strand underpins our earlier work on health decisions and behaviour change.
+
+        ### Current projects
+          - GRACE: Gauging Resilience in the face of uncertAinty through Creative Engagement
+          - Embodied and distributed cognition in art-making and creative problem solving
+          - Arts-based approaches to wellbeing at work
+          - Community-centred nature-based solutions for climate adaptation
+          - The psychology of environmental choices
+          - Decision-making in academic peer review
     design:
       columns: '1'
       background:
@@ -55,25 +61,25 @@ sections:
         padding: ['20px', '0', '20px', '0']
       css_class: fullscreen
   
-  # - block: collection
-  #   active: false
-  #   content:
-  #     title: Latest News
-  #     subtitle:
-  #     text:
-  #     count: 5
-  #     filters:
-  #       author: ''
-  #       category: ''
-  #       exclude_featured: false
-  #       publication_type: ''
-  #       tag: ''
-  #     offset: 0
-  #     order: desc
-  #     page_type: post
-  #   design:
-  #     view: card
-  #     columns: '1'
+  - block: collection
+    content:
+      title: Latest News
+      subtitle:
+      text:
+      count: 3
+      filters:
+        folders:
+          - post
+        author: ''
+        category: ''
+        exclude_featured: false
+        publication_type: ''
+        tag: ''
+      offset: 0
+      order: desc
+    design:
+      view: compact
+      columns: '1'
   
   # - block: markdown
   #   content:

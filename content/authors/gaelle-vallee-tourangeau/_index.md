@@ -23,12 +23,12 @@ organizations:
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research explores creative cognition, sustainable decision-making, and behavioural change in creative, organisational and health contexts.
+bio: My research explores creative practice, embodied and distributed cognition, and decision-making under uncertainty.
 
 interests:
-  - Creative Cognition & Human-AI Collaboration
-  - Decision-Making & Behavioural Science
-  - Organisational Creativity & Behaviour Change
+  - Creative practice and resilience
+  - Embodied and distributed (4E) cognition
+  - Decision-making under uncertainty
 
 education:
   courses:
@@ -88,6 +88,10 @@ user_groups:
 
 I am Professor of Behavioural Science at Kingston Business School, where I led research and enterprise strategy (2019–2025) and served as Town House Fellow (2023–2024). I am a member of the Behaviour, Business and Policy Institute at Kingston University and I lead the BeSCi research group, exploring behavioural insights, decision-making, and creative cognition.
 
-My research investigates how people make decisions, solve problems, and regulate motivation—especially in creative, organisational, sustainability, and healthcare contexts. I’ve published over 60 peer-reviewed articles and received funding from the Wellcome Trust, Leverhulme Trust, Sanofi-Pasteur, and others.
+My research investigates how people think, decide and create, with a current focus on creative practice and resilience in the face of uncertainty. I’ve published over 60 peer-reviewed articles and received funding from UKRI, the Wellcome Trust, the Leverhulme Trust and Sanofi-Pasteur, among others.
 
-I’ve served as President of the European Association for Decision Making and contribute as Associate Editor for the European Review of Applied Psychology and currently serving as guest editor for AI & Society. My work has been featured in The New York Times, BMJ, France Inter, and LSE Business Review, and I regularly consult for organisations including  PromoVeritas, Quadrangle, and Sanofi-Pasteur.
+I’ve served as President of the European Association for Decision Making and received the APA Raymond S. Nickerson Award. I sit on the editorial board of *Decision*, serve as Associate Editor for the European Review of Applied Psychology, and am guest editor for AI & Society.
+
+My work has been featured in The New York Times, BMJ, France Inter, and LSE Business Review, and I regularly consult for organisations including PromoVeritas, Quadrangle, and Sanofi-Pasteur.
+
+I also paint, and my studio practice informs my research on creativity: [gaelle-artstudio.com](https://www.gaelle-artstudio.com).
